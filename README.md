@@ -8,3 +8,5 @@ ENTROPLESS explores a new approach to personal productivity through an adaptive 
 
 What if technology could better understand your context and adapt to your needs?
 
+![ENTROPLESS](./Entropless.png)
+![ENTROPLESS Outcome](./outcome.jpeg)
